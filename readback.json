@@ -1,0 +1,20 @@
+{
+  "model": "course.learner_10.case_selection_model",
+  "model_description": "course.learner_10.case_selection_model",
+  "aliases": {
+    "champion": "1"
+  },
+  "versions": [
+    {
+      "version": "1",
+      "run_id": "6f329ec7d7524d3ea4f5b7b22ddd6b87",
+      "description": "1"
+    },
+    {
+      "version": "2",
+      "run_id": "fd513950ef334a0e88daf757c25c39a1",
+      "description": "It is no longer in use because the candidate was trained without the other income field. It missed the following cases: CS-2026-0412, CS-2026-0419, CS-2026-0423, CS-2026-0431, CS-2026-0436 and CS-2026-0440. These 6 cases reports other income above $15,000."
+    }
+  ],
+  "read_at": "2026-12-11T17:41:35+00:00"
+}

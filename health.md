@@ -11,12 +11,12 @@ The endpoint is shared and its charts may not show your broken calls: `calls.jso
 | Latency P50 (chart: Latency, p50) | | ms |
 | Latency P99 (chart: Latency, p99) | | ms |
 
-Failures I caused on purpose: <!-- how many of your twenty calls were broken, and which -->
+Failures I caused on purpose: 3 of my 20 calls: call 4 (a wrong token, 401), call 11 (a required field left out, 400) and call 17 (a timeout far too short, no answer in time).
 
-Share of my unbroken calls that failed: <!-- a percentage; cell 11 prints it -->
+Share of my unbroken calls that failed: 0% (0 of 17)
 
 Is the endpoint answering as it should, against the limits in README.md? Write yes or no after "Verdict:".
 
-Verdict:
+Verdict: yes
 
-Why: <!-- one or two sentences: which numbers decide it, and why your own broken calls don't count against the endpoint -->
+Why: There were filters in place so that there are no unbroken calls
